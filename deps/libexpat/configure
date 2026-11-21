@@ -658,6 +658,8 @@ am__EXEEXT_TRUE
 LTLIBOBJS
 LIBOBJS
 CMAKE_SHARED_LIBRARY_PREFIX
+enable_shared
+enable_static
 AM_LDFLAGS
 AM_CXXFLAGS
 AM_CFLAGS
@@ -25262,4 +25264,3 @@ Continue with e.g.:
   make -j2
   make check
   sudo make install" >&6;}
-

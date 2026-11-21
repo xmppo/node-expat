@@ -547,6 +547,8 @@ AS_CASE("${host_os}",
   [CMAKE_SHARED_LIBRARY_PREFIX=lib])
 AC_MSG_RESULT([${CMAKE_SHARED_LIBRARY_PREFIX}])
 AC_SUBST([CMAKE_SHARED_LIBRARY_PREFIX])
+AC_SUBST([enable_shared])
+AC_SUBST([enable_static])
 
 AS_CASE("${host_os}",
   [darwin*], [
