@@ -47,9 +47,30 @@
       'product_prefix': 'lib',
       'type': 'static_library',
       'sources': [
+        'lib/xcs.c',
         'lib/xmlparse.c',
         'lib/xmltok.c',
         'lib/xmlrole.c',
+      ],
+      'conditions': [
+        ['OS=="win"', {
+          'sources': [
+            'lib/random_rand_s.c',
+          ],
+        }],
+        ['OS!="win"', {
+          'sources': [
+            'lib/random_arc4random.c',
+            'lib/random_arc4random_buf.c',
+            'lib/random_dev_urandom.c',
+            'lib/random_getentropy.c',
+          ],
+        }],
+        ['OS=="linux"', {
+          'sources': [
+            'lib/random_getrandom.c',
+          ],
+        }],
       ],
       'defines': [
         'PIC',
